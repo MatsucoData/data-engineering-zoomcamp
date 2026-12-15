@@ -17,3 +17,4 @@ serving_dir
 *.csv
 *.duckdb
 .vscode/
+.venv/
