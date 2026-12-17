@@ -18,3 +18,4 @@ serving_dir
 *.duckdb
 .vscode/
 .venv/
+/01-docker-terraform/pipeline/notebook.ipynb
