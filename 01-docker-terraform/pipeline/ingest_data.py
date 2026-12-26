@@ -60,6 +60,10 @@ def run(pg_user, pg_pass, pg_host, pg_port, pg_db, year, month, target_table, ch
     first = True
 
     for df_chunk in tqdm(df_iter):
+        
+        # Normalisation des noms de colonnes : lowercase + snake_case
+        df_chunk.columns = [col.lower().replace('-','_') for col in df_chunk.columns]
+
         if first:
             df_chunk.head(0).to_sql(
                 name=target_table,
